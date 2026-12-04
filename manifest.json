@@ -1,33 +1,33 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "channel": "stable",
-  "download_url": "https://github.com/Azharran/lyra-releases/releases/download/v0.7.1/lyra-0.7.1.zip",
-  "sha256": "45c5bd13bfdb35215f34af59d75172b71cd5dba68aad27b154411bafaaa41bf4",
-  "size": 238552859,
+  "download_url": "https://github.com/Azharran/lyra-releases/releases/download/v0.7.2/lyra-0.7.2.zip",
+  "sha256": "9100193d8dd001e3d62cb1250994dd966b9177aa7177d8d0e93ad83de2c5b11b",
+  "size": 239111522,
   "mandatory": false,
   "min_version_required": "0.1.0",
   "schema_version": 1,
   "release_notes": [
-    "Séquence d'amorçage : nouvel écran de chargement au démarrage du jeu",
-    "Flotte : missiles affichés et remplaçables sous chaque lance-missiles",
-    "Armes : dégâts par tir de tous les types (Skarnov 67), 34 armes corrigées",
-    "Craft : recul en pourcentage gagné, stats de l'arme reliées aux curseurs de qualité",
-    "Boutique : 45 armes hors UEX reconnues, renvoi vers leur blueprint",
-    "Position suivie après un saut quantique",
-    "Voix : 18 commandes de ciblage et contre-mesures, signature à la voix",
-    "Interface : bordure de l'étendu redessinée, écrans harmonisés"
+    "Si la mise à jour échoue au premier essai : laisse LYRA se relancer, puis relance la mise à jour sans la fermer",
+    "Télémétrie du jeu (à activer) : solde, état du vaisseau, alertes de vol et nouvelles commandes",
+    "Niveaux de parole : « sois plus discrète », « sois silencieuse », « tu peux parler plus »",
+    "Push-to-talk par défaut ; l'écoute ouverte demande désormais ton accord",
+    "Sécurité : une page web ne peut plus piloter les serveurs locaux de LYRA",
+    "Flotte : PDC de l'Idris à part, arme de nez au choix",
+    "Boutique : « où vendre du RMC » ; overlay mis à niveau (Electron)",
+    "Corrections : mise à jour, hauling, annonces en double, stock par code de station, routes vers les avant-postes"
   ],
-  "published_at": "2026-11-18T12:11:02Z",
+  "published_at": "2026-12-04T21:23:59Z",
   "runtime": {
-    "id": "py3.11.9-763eaf8fe64bd815",
-    "url": "https://github.com/Azharran/lyra-releases/releases/download/runtime-py3.11.9-763eaf8fe64bd815/lyra-runtime-py3.11.9-763eaf8fe64bd815.zip",
-    "sha256": "24e7606da6c50eb7b59932b155ec60d2981be9bf0dd1f9225ac7d88b6f72d379",
-    "size": 205150926
+    "id": "py3.11.9-1201bc9aa0d3c0f6",
+    "url": "https://github.com/Azharran/lyra-releases/releases/download/runtime-py3.11.9-1201bc9aa0d3c0f6/lyra-runtime-py3.11.9-1201bc9aa0d3c0f6.zip",
+    "sha256": "ffeda941d0dee1a780cf7d1d2d4cd7280ad8541021901aa0ac6f377f9305548b",
+    "size": 216034013
   },
   "electron": {
-    "id": "electron-33.2.1",
-    "url": "https://github.com/Azharran/lyra-releases/releases/download/electron-33.2.1/lyra-electron-33.2.1.zip",
-    "sha256": "02ac686171569f175b02cf69276105b7cabe17c48de7434c17c38827a805bd20",
-    "size": 115019899
+    "id": "electron-45.5.0",
+    "url": "https://github.com/Azharran/lyra-releases/releases/download/electron-45.5.0/lyra-electron-45.5.0.zip",
+    "sha256": "45203a7382deda864e63bd32742dd000103529bca8884b6c49d6815f36077b60",
+    "size": 158528093
   }
 }
