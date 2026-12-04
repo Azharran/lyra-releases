@@ -1,28 +1,26 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "channel": "stable",
-  "download_url": "https://github.com/Azharran/lyra-releases/releases/download/v0.7.2/lyra-0.7.2.zip",
-  "sha256": "9100193d8dd001e3d62cb1250994dd966b9177aa7177d8d0e93ad83de2c5b11b",
-  "size": 239111522,
+  "download_url": "https://github.com/Azharran/lyra-releases/releases/download/v0.7.3/lyra-0.7.3.zip",
+  "sha256": "fc69d7cb7b649db2412cea661b6469e14f7c262128be8cbd6ec4ce0bdb3fe0aa",
+  "size": 239112805,
   "mandatory": false,
   "min_version_required": "0.1.0",
   "schema_version": 1,
   "release_notes": [
-    "Si la mise à jour échoue au premier essai : laisse LYRA se relancer, puis relance la mise à jour sans la fermer",
-    "Télémétrie du jeu (à activer) : solde, état du vaisseau, alertes de vol et nouvelles commandes",
-    "Niveaux de parole : « sois plus discrète », « sois silencieuse », « tu peux parler plus »",
-    "Push-to-talk par défaut ; l'écoute ouverte demande désormais ton accord",
-    "Sécurité : une page web ne peut plus piloter les serveurs locaux de LYRA",
-    "Flotte : PDC de l'Idris à part, arme de nez au choix",
-    "Boutique : « où vendre du RMC » ; overlay mis à niveau (Electron)",
-    "Corrections : mise à jour, hauling, annonces en double, stock par code de station, routes vers les avant-postes"
+    "Corrige la 0.7.2, qui ne répondait plus à aucune demande. Bloqué ? Panneau de contrôle > Données & mises à jour",
+    "Depuis la 0.7.1 ou plus ancienne, si la mise à jour échoue au premier essai : laisse LYRA se relancer, puis relance-la sans la fermer",
+    "Overlay compact : la hauteur suit le bloc affiché",
+    "Hauling : la carte des escales tient sans défiler, colonne des étapes plus étroite",
+    "Scan de contrat et lecture de la santé : plus de fenêtre noire qui clignote",
+    "LYRA réserve environ deux fois moins de mémoire"
   ],
-  "published_at": "2026-12-04T21:23:59Z",
+  "published_at": "2026-12-04T23:24:35Z",
   "runtime": {
-    "id": "py3.11.9-1201bc9aa0d3c0f6",
-    "url": "https://github.com/Azharran/lyra-releases/releases/download/runtime-py3.11.9-1201bc9aa0d3c0f6/lyra-runtime-py3.11.9-1201bc9aa0d3c0f6.zip",
-    "sha256": "ffeda941d0dee1a780cf7d1d2d4cd7280ad8541021901aa0ac6f377f9305548b",
-    "size": 216034013
+    "id": "py3.11.9-b779b10361111219",
+    "url": "https://github.com/Azharran/lyra-releases/releases/download/runtime-py3.11.9-b779b10361111219/lyra-runtime-py3.11.9-b779b10361111219.zip",
+    "sha256": "6f5e850733ae446d238608aecc654d456dc02780968474e0bf25f1f99943cf01",
+    "size": 216018634
   },
   "electron": {
     "id": "electron-45.5.0",
